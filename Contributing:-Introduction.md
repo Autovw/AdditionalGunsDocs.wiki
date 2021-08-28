@@ -21,6 +21,15 @@ If you are planning to contribute multiple assets to the mod please consider ins
 * [GitHub Desktop](https://desktop.github.com/)
   * _Even though GitHub Desktop isn't required if you are experienced with Git, it does add a very easy to use GUI which makes using Git easier for people that prefer a simple GUI over the command line. Keep in mind that GitHub Desktop requires Git to be installed!_
 
+Planning on doing programming? Install these too!
+
+* [IntelliJ IDEA](https://www.jetbrains.com/idea/download/?fromIDE=#section=windows) or [Eclipse IDE](https://www.eclipse.org/downloads/)
+
+* JDK (Java Development Kit)
+  * [AdoptOpenJDK](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot)
+  * [Adoptium](https://adoptium.net/?variant=openjdk8&jvmVariant=hotspot)
+  * [Oracle](https://adoptium.net/?variant=openjdk8&jvmVariant=hotspot)
+
 ***
 
 Pages....
