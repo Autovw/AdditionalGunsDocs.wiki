@@ -17,8 +17,6 @@ After you've created a fork you should have your own Additional Guns repository 
 
 You do not want to make any new commits to the **main** branch. Create a new branch from the **main** branch instead so you can keep the **main** branch up-to-date with the latest commits from **Mr-Pineapple/AdditionalGuns**.
 
-![CreateBranch1](https://i.postimg.cc/rybNhgp1/Knipsel-398.png)
-![CreateBranch2](https://i.postimg.cc/zXgS4WL9/Knipsel-399.png)
-![CreateBranch3](https://i.postimg.cc/Njv7tMmL/Knipsel-400.png)
+![CreateNewBranch](https://i.postimg.cc/SRQcdpQq/create-new-branch.png)
 
 ### work in progress...
