@@ -19,4 +19,14 @@ You do not want to make any new commits to the **main** branch. Create a new bra
 
 ![CreateNewBranch](https://i.postimg.cc/SRQcdpQq/create-new-branch.png)
 
+### And that should be it you did _not_ install Git and GitHub Desktop! _Reference: [Introduction](https://github.com/Autovw/AdditionalGunsDocs/wiki/Contributing:-Introduction)_
+
+## GitHub Desktop: Cloning the repository locally
+
+Once you've installed [GitHub Desktop](https://desktop.github.com), and logged in with your GitHub account, go to **File** > **Clone repository...** > **github-username/AdditionalGuns** and click **Clone**.
+
+## GitHub Desktop: Switching branches
+
+After you've cloned the repository make sure to switch to the new branch.
+
 ### work in progress...
